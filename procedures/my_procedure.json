@@ -1,0 +1,21 @@
+[
+  {
+    "tool_name": "write_file",
+    "args": {
+      "file_path": "my_new_file.txt",
+      "content": "This is a test of the new procedure system."
+    }
+  },
+  {
+    "tool_name": "read_file",
+    "args": {
+      "file_path": "my_new_file.txt"
+    }
+  },
+  {
+    "tool_name": "run_shell_command",
+    "args": {
+      "command": "echo 'Procedure finished successfully!'"
+    }
+  }
+]

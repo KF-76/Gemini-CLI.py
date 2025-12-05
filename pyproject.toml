@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemini-cli"
+version = "0.1.0"
+description = "A Python-based implementation of the Gemini CLI."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+dependencies = [
+    # For the CLI package
+    "rich",
+    "prompt-toolkit",
+    "python-dotenv",
+
+    # For the Core package
+    "google-genai",
+    "google-cloud-storage",
+
+    # For the Tools ecosystem
+    "requests",
+    "httpx",
+
+    # For the A2A Server
+    "fastapi",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+]
+
+[project.scripts]
+gemini = "cli.main:run"
+
+[tool.setuptools.packages]
+find = {}
+

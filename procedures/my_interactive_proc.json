@@ -1,0 +1,15 @@
+[
+  {
+    "tool_name": "write_file",
+    "args": {
+      "file_path": "test_interactive.txt",
+      "content": "This is from an interactive procedure."
+    }
+  },
+  {
+    "tool_name": "read_file",
+    "args": {
+      "file_path": "test_interactive.txt"
+    }
+  }
+]
